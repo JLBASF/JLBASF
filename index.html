@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CityClean OnDemand - Rivas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50">
+
+  <!-- Hero Section -->
+  <section class="relative h-screen flex items-center justify-center bg-cover bg-center" style="background-image: url('https://img.freepik.com/free-photo/children-collects-garbage-garbage-bags-park_5911671.htm');">
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+    <div class="relative z-10 text-center px-6 max-w-3xl">
+      <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight drop-shadow-lg">
+        CityClean OnDemand  
+      </h1>
+      <p class="mt-4 text-lg md:text-2xl text-gray-200">
+        La ciudad limpia, cuando la necesitas.  
+        Un servicio de limpieza bajo demanda para todos los vecinos de Rivas.
+      </p>
+      <a href="#contacto" class="mt-8 inline-block bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-6 rounded-full shadow-lg transition">
+        ¡Solicita limpieza ahora!
+      </a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="py-16 bg-white">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900">¿Qué es CityClean OnDemand?</h2>
+      <p class="mt-4 text-lg text-gray-600">
+        Una solución innovadora para que los vecinos puedan solicitar limpieza puntual en parques, calles y espacios públicos de Rivas.  
+        ¡Tú avisas, el ayuntamiento responde!
+      </p>
+      <div class="mt-10 grid md:grid-cols-3 gap-8">
+        <div class="bg-gray-100 p-6 rounded-2xl shadow">
+          <img src="https://img.freepik.com/premium-photo/globe-earth-with-trash-white-background-concept-ecology-problem_16793160.htm" alt="Globo con basura" class="w-full h-48 object-cover rounded-xl mb-4">
+          <h3 class="text-xl font-semibold">Impacto Ambiental</h3>
+          <p class="text-gray-600 mt-2">Mejora el entorno reduciendo focos de suciedad y protegiendo el medio ambiente.</p>
+        </div>
+        <div class="bg-gray-100 p-6 rounded-2xl shadow">
+          <img src="https://img.freepik.com/free-photo/deflated-earth-balloon-metal-trash-bin_2555204.htm" alt="Globo tierra en papelera" class="w-full h-48 object-cover rounded-xl mb-4">
+          <h3 class="text-xl font-semibold">Participación Ciudadana</h3>
+          <p class="text-gray-600 mt-2">Los vecinos son parte activa de la solución, notificando incidencias en tiempo real.</p>
+        </div>
+        <div class="bg-gray-100 p-6 rounded-2xl shadow">
+          <img src="https://img.freepik.com/free-photo/children-collects-garbage-garbage-bags-park_5911671.htm" alt="Niños recogiendo basura" class="w-full h-48 object-cover rounded-xl mb-4">
+          <h3 class="text-xl font-semibold">Ciudad Más Limpia</h3>
+          <p class="text-gray-600 mt-2">Un Rivas más limpio, seguro y agradable para todos los ciudadanos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section id="contacto" class="py-20 bg-green-50">
+    <div class="max-w-3xl mx-auto px-6">
+      <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900">Contáctanos</h2>
+      <p class="mt-4 text-lg text-gray-600 text-center">
+        ¿Tienes una zona que necesita limpieza? Completa el formulario y nuestro equipo lo gestionará.
+      </p>
+      <form action="https://formspree.io/f/mwkzjywd" method="POST" class="mt-10 bg-white p-8 rounded-2xl shadow-lg space-y-6">
+        <div>
+          <label class="block text-left text-gray-700 font-medium">Nombre</label>
+          <input type="text" name="nombre" required class="w-full mt-2 p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-400">
+        </div>
+        <div>
+          <label class="block text-left text-gray-700 font-medium">Correo electrónico</label>
+          <input type="email" name="email" required class="w-full mt-2 p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-400">
+        </div>
+        <div>
+          <label class="block text-left text-gray-700 font-medium">Ubicación (parque, calle, plaza...)</label>
+          <input type="text" name="ubicacion" required class="w-full mt-2 p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-400">
+        </div>
+        <div>
+          <label class="block text-left text-gray-700 font-medium">Descripción del problema</label>
+          <textarea name="descripcion" rows="4" required class="w-full mt-2 p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-400"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-6 rounded-lg transition shadow-md">
+          Enviar solicitud
+        </button>
+      </form>
+      <p class="text-center text-sm text-gray-500 mt-6">O escríbenos directamente a <a href="mailto:jlborralloa@yahoo.es" class="text-green-600 font-medium">jlborralloa@yahoo.es</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-gray-400 py-6 mt-10">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+      <p>&copy; 2025 CityClean OnDemand. Todos los derechos reservados.</p>
+      <p>Hecho con ❤️ para Rivas-Vaciamadrid</p>
+    </div>
+  </footer>
+
+</body>
+</html>
